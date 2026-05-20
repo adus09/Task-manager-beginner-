@@ -11,13 +11,13 @@ Tasks ask for 3 details: name of task, details of task, day(s) until due date
 data is arranged in ascending order with respect to day(s) until deadline.
 
 This project involved concepts of:
-dictionaries
-nested structures
-sorting
-lambda functions
-file handling
-modularity
-control flow
-iterative design
+dictionaries,
+nested structures,
+sorting,
+lambda functions,
+file handling,
+modularity,
+control flow,
+iterative design,
 
 Unfortunately due to my lack of ability, two tasks with the same name cannot be added.
